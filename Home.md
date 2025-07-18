@@ -1,4 +1,4 @@
-# Welcome to the official moviemaker text wiki.
+### Welcome to the official moviemaker text wiki.
 
 The main features and peculiarities of each type of innovation are described here.
 <br/>
